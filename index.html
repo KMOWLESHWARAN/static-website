@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Discover what's showing at The Starlight Cinema.">
+  <title>The Starlight — Cinema, your way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="The Starlight home"><span class="brand-mark">✳</span><span>THE STARLIGHT</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#films">Now showing</a><a href="#about">Our cinema</a><a href="#visit">Visit us</a>
+    </nav>
+    <a class="header-cta" href="#films">Find a film <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="A warmly lit cinema with a glowing movie screen"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> YOUR NEIGHBOURHOOD CINEMA</p>
+        <h1 id="hero-title">The magic<br>starts <em>here.</em></h1>
+        <p class="hero-copy">Big stories. Comfy seats. The best kind of night out. Find your next favourite film at The Starlight.</p>
+        <a class="button button-gold" href="#films">Explore what's on <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-star">✳</span><span>GOOD FILMS<br>GOOD COMPANY</span></div>
+      <div class="hero-index">01 <span></span> 03</div>
+    </section>
+
+    <section class="now-showing section-wrap" id="films">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE BIG SCREEN, RIGHT NOW</p><h2>Now showing<span class="gold-dot">.</span></h2></div>
+        <a class="text-link" href="#visit">See all showtimes <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="film-grid">
+        <article class="film-card">
+          <a class="poster poster-one" href="#visit" aria-label="Showtimes for The Last Light"><span class="poster-tag">NEW RELEASE</span><span class="poster-art art-sun"></span><span class="poster-title">THE<br>LAST LIGHT</span><span class="poster-meta">A FILM BY E. HART</span></a>
+          <div class="film-info"><div><h3>The Last Light</h3><p>Drama <span>·</span> 2h 08m <span>·</span> PG-13</p></div><a class="round-link" href="#visit" aria-label="Book The Last Light">↗</a></div>
+        </article>
+        <article class="film-card">
+          <a class="poster poster-two" href="#visit" aria-label="Showtimes for A Little Elsewhere"><span class="poster-tag">AUDIENCE FAVOURITE</span><span class="poster-art art-moon"></span><span class="poster-title">A LITTLE<br>ELSEWHERE</span><span class="poster-meta">A FILM BY N. MORI</span></a>
+          <div class="film-info"><div><h3>A Little Elsewhere</h3><p>Adventure <span>·</span> 1h 52m <span>·</span> PG</p></div><a class="round-link" href="#visit" aria-label="Book A Little Elsewhere">↗</a></div>
+        </article>
+        <article class="film-card">
+          <a class="poster poster-three" href="#visit" aria-label="Showtimes for The Blue Hour"><span class="poster-tag">ONE WEEK ONLY</span><span class="poster-art art-blue"></span><span class="poster-title">THE<br>BLUE HOUR</span><span class="poster-meta">A FILM BY A. RIVERA</span></a>
+          <div class="film-info"><div><h3>The Blue Hour</h3><p>Mystery <span>·</span> 1h 44m <span>·</span> PG-13</p></div><a class="round-link" href="#visit" aria-label="Book The Blue Hour">↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-band" id="about"><span class="quote-star">✳</span><p>“A little escape, a lot of <em>feeling.</em>”</p><span class="quote-caption">THAT'S THE STARLIGHT PROMISE</span></section>
+
+    <section class="visit section-wrap" id="visit">
+      <div class="visit-copy"><p class="eyebrow">MAKE A NIGHT OF IT</p><h2>Your seat<br>is waiting<span class="gold-dot">.</span></h2><p>Settle in, switch off, and let the story take you somewhere. Our doors—and the popcorn—are always open.</p><a class="button button-dark" href="mailto:hello@thestarlight.example">Plan your visit <span aria-hidden="true">→</span></a></div>
+      <div class="visit-card"><div class="visit-image" role="img" aria-label="Cinema seats ready for moviegoers"></div><div class="visit-details"><div><span class="detail-label">FIND US</span><p>18 Lantern Lane<br>Downtown, NY 10012</p></div><div><span class="detail-label">BOX OFFICE</span><p>Every day<br>12:00 pm — 10:30 pm</p></div><span class="map-pin" aria-hidden="true">↗</span></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>THE STARLIGHT</span></a><p>Made for movie people, since 1987.</p><div class="footer-links"><a href="#films">Films</a><a href="#about">About</a><a href="mailto:hello@thestarlight.example">Contact</a></div><span class="copyright">© 2025 THE STARLIGHT CINEMA</span></footer>
+</body>
+</html>
